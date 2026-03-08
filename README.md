@@ -191,9 +191,3 @@ pytest tests/ -v
 - Models trained on specific datasets may not generalise across domains, languages, or time periods.
 - Satire and opinion pieces may be misclassified — context matters.
 - Do not use for automated content moderation without human oversight.
-
----
-
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE) for details.
